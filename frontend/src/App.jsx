@@ -57,102 +57,102 @@ function App() {
 
       <div className="glass-card">
         <div className="card-header">
-          <h2>📝 إدخال البيانات الحيوية</h2>
+          <h2>📝 إدخال البيانات الحيوية (Medical Data)</h2>
           <p>يرجى التأكد من دقة البيانات للحصول على أفضل نتيجة</p>
         </div>
         
         <form onSubmit={handleSubmit} className="prediction-form">
           <div className="form-grid">
             <div className="input-group">
-              <label>العمر</label>
+              <label>العمر (Age)</label>
               <input type="number" id="age" value={formData.age} onChange={handleChange} placeholder="مثل: 45" required />
               <span className="hint">أدخل العمر بالسنوات</span>
             </div>
             <div className="input-group">
-              <label>الجنس</label>
+              <label>الجنس (Sex)</label>
               <select id="sex" value={formData.sex} onChange={handleChange}>
-                <option value="1">ذكر</option>
-                <option value="0">أنثى</option>
+                <option value="1">ذكر (Male)</option>
+                <option value="0">أنثى (Female)</option>
               </select>
               <span className="hint">اختر الجنس البيولوجي</span>
             </div>
             <div className="input-group">
-              <label>نوع ألم الصدر</label>
+              <label>نوع ألم الصدر (Chest Pain)</label>
               <select id="cp" value={formData.cp} onChange={handleChange}>
-                <option value="0">ذبحة صدرية نموذجية</option>
-                <option value="1">ذبحة صدرية غير نموذجية</option>
-                <option value="2">ألم غير متعلق بالذبحة</option>
-                <option value="3">بدون أعراض</option>
+                <option value="0">Typical Angina (نموذجي)</option>
+                <option value="1">Atypical Angina</option>
+                <option value="2">Non-anginal Pain</option>
+                <option value="3">Asymptomatic (بدون أعراض)</option>
               </select>
               <span className="hint">وصف شدة ونوع ألم الصدر</span>
             </div>
             <div className="input-group">
-              <label>ضغط الدم</label>
+              <label>ضغط الدم (Blood Pressure)</label>
               <input type="number" id="trestbps" value={formData.trestbps} onChange={handleChange} placeholder="مثل: 120" required />
-              <span className="hint">ضغط الدم عند الراحة (mmHg)</span>
+              <span className="hint">ضغط الدم الانبساطي عند الراحة (mmHg)</span>
             </div>
             <div className="input-group">
-              <label>الكوليسترول</label>
+              <label>الكوليسترول (Cholesterol)</label>
               <input type="number" id="chol" value={formData.chol} onChange={handleChange} placeholder="مثل: 200" required />
-              <span className="hint">مستوى الكوليسترول في الدم (mg/dl)</span>
+              <span className="hint">مستوى الكوليسترول الكلي (mg/dl)</span>
             </div>
             <div className="input-group">
-              <label>سكر الدم الصائم</label>
+              <label>سكر الدم الصائم (Fasting Blood Sugar)</label>
               <select id="fbs" value={formData.fbs} onChange={handleChange}>
                 <option value="0">أقل من 120</option>
                 <option value="1">أكثر من 120</option>
               </select>
-              <span className="hint">هل نسبة السكر الصائم 120 mg/dl؟</span>
+              <span className="hint">هل نسبة السكر الصائم  120 mg/dl؟</span>
             </div>
             <div className="input-group">
-              <label>نتائج تخطيط القلب</label>
+              <label>تخطيط القلب (Resting ECG)</label>
               <select id="restecg" value={formData.restecg} onChange={handleChange}>
-                <option value="0">طبيعي</option>
-                <option value="1">اضطراب في موجة ST-T</option>
-                <option value="2">تضخم البطين الأيسر</option>
+                <option value="0">Normal (طبيعي)</option>
+                <option value="1">ST-T Wave Abnormality</option>
+                <option value="2">Left Ventricular Hypertrophy</option>
               </select>
               <span className="hint">نتائج رسم القلب الكهربائي عند الراحة</span>
             </div>
             <div className="input-group">
-              <label>أقصى نبض للقلب</label>
+              <label>أقصى نبض (Max Heart Rate)</label>
               <input type="number" id="thalach" value={formData.thalach} onChange={handleChange} placeholder="مثل: 150" required />
-              <span className="hint">أعلى معدل ضربات قلب تم الوصول إليه</span>
+              <span className="hint">أعلى معدل ضربات قلب (Thalach)</span>
             </div>
             <div className="input-group">
-              <label>ذبحة ناتجة عن المجهود</label>
+              <label>ذبحة مجهودية (Exercise Angina)</label>
               <select id="exang" value={formData.exang} onChange={handleChange}>
-                <option value="0">لا</option>
-                <option value="1">نعم</option>
+                <option value="0">لا (No)</option>
+                <option value="1">نعم (Yes)</option>
               </select>
               <span className="hint">هل يحدث ألم عند ممارسة الرياضة؟</span>
             </div>
             <div className="input-group">
-              <label>انخفاض قطاع ST</label>
-              <input type="number" step="0.1" id="oldpeak" value={formData.age === '' ? '' : formData.oldpeak} onChange={handleChange} placeholder="مثل: 1.0" required />
-              <span className="hint">قيمة انخفاض ST الناتج عن المجهود مقارنة بالراحة (موجودة في فحص الجهد)</span>
+              <label>انخفاض قطاع ST (Oldpeak)</label>
+              <input type="number" step="0.1" id="oldpeak" value={formData.oldpeak} onChange={handleChange} placeholder="مثل: 1.0" required />
+              <span className="hint">قيمة انخفاض ST الناتج عن المجهود (Oldpeak)</span>
             </div>
             <div className="input-group">
-              <label>ميل قطاع ST</label>
+              <label>ميل قطاع ST (Slope)</label>
               <select id="slope" value={formData.slope} onChange={handleChange}>
-                <option value="0">صاعد (Upsloping)</option>
-                <option value="1">مسطح (Flat)</option>
-                <option value="2">هابط (Downsloping)</option>
+                <option value="0">Upsloping (صاعد)</option>
+                <option value="1">Flat (مسطح)</option>
+                <option value="2">Downsloping (هابط)</option>
               </select>
               <span className="hint">شكل الموجة الكهربائية أثناء ذروة المجهود</span>
             </div>
             <div className="input-group">
-              <label>الأوعية الملونة</label>
+              <label>الأوعية الملونة (Major Vessels)</label>
               <input type="number" id="ca" value={formData.ca} onChange={handleChange} min="0" max="4" required />
-              <span className="hint">عدد الأوعية الدموية الرئيسية التي ظهرت في فحص القسطرة (0-4)</span>
+              <span className="hint">عدد الأوعية الملونة بالصبغة في القسطرة (0-4)</span>
             </div>
             <div className="input-group">
-              <label>فحص الثلاسيميا</label>
+              <label>فحص الثلاسيميا (Thal)</label>
               <select id="thal" value={formData.thal} onChange={handleChange}>
-                <option value="1">طبيعي (Normal)</option>
-                <option value="2">عطل ثابت (Fixed Defect)</option>
-                <option value="3">عطل قابل للإصلاح (Reversible Defect)</option>
+                <option value="1">Normal (طبيعي)</option>
+                <option value="2">Fixed Defect (عطل ثابت)</option>
+                <option value="3">Reversible Defect (عطل قابل للإصلاح)</option>
               </select>
-              <span className="hint">نتيجة فحص الدم الوراثي الخاص بنسبة الهيموجلوبين</span>
+              <span className="hint">نتيجة فحص الدم الوراثي (Thalassemia)</span>
             </div>
           </div>
 
@@ -163,12 +163,12 @@ function App() {
 
         {result && (
           <div className={`result-box ${result.prediction === 'Positive' ? 'positive' : 'negative'}`}>
-            <div className="result-badge">تحليل الحالة الفردية</div>
+            <div className="result-badge">تحليل الحالة الفردية (Individual Analysis)</div>
             <h2>النتيجة: {result.prediction === 'Positive' ? 'إيجابي (توجد خطورة)' : 'سلبي (حالة مستقرة)'}</h2>
             
             <div className="risk-indicator">
               <div className="risk-label">
-                <span>مستوى خطورة الإصابة بناءً على المدخلات:</span>
+                <span>مستوى خطورة الإصابة (Risk Level):</span>
                 <span className="risk-percent">{result.probability}%</span>
               </div>
               <div className="meter">
@@ -183,8 +183,8 @@ function App() {
 
             <p className="advice">
               {result.prediction === 'Positive' 
-                ? "⚠️ تنبيه: تشير التحليلات إلى وجود علامات مرضية. يرجى التوجه لأقرب مركز قلب للفحص السريري." 
-                : "✅ تطمين: المؤشرات الحيوية ضمن النطاق الآمن. استمر في ممارسة الرياضة وتناول الغذاء الصحي."}
+                ? "⚠️ تنبيه: تشير التحليلات إلى وجود علامات مرضية. يرجى مراجعة طبيب مختص فوراً لإجراء فحص سريري (Clinical Examination)." 
+                : "✅ تطمين: المؤشرات الحيوية ضمن النطاق الآمن. استمر في نمط حياتك الصحي (Healthy Lifestyle)."}
             </p>
             
             <div className="accuracy-disclaimer">
