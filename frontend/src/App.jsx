@@ -79,10 +79,10 @@ function App() {
             <div className="input-group">
               <label>نوع ألم الصدر (Chest Pain)</label>
               <select id="cp" value={formData.cp} onChange={handleChange}>
-                <option value="0">Typical Angina (نموذجي)</option>
-                <option value="1">Atypical Angina</option>
-                <option value="2">Non-anginal Pain</option>
-                <option value="3">Asymptomatic (بدون أعراض)</option>
+                <option value="0">ذبحة نموذجية (Typical Angina)</option>
+                <option value="1">ذبحة غير نموذجية (Atypical Angina)</option>
+                <option value="2">ألم غير ذبحي (Non-anginal Pain)</option>
+                <option value="3">بدون أعراض (Asymptomatic)</option>
               </select>
               <span className="hint">وصف شدة ونوع ألم الصدر</span>
             </div>
@@ -99,17 +99,17 @@ function App() {
             <div className="input-group">
               <label>سكر الدم الصائم (Fasting Blood Sugar)</label>
               <select id="fbs" value={formData.fbs} onChange={handleChange}>
-                <option value="0">أقل من 120</option>
-                <option value="1">أكثر من 120</option>
+                <option value="0">أقل من 120 (Below 120)</option>
+                <option value="1">أكثر من 120 (Above 120)</option>
               </select>
               <span className="hint">هل نسبة السكر الصائم  120 mg/dl؟</span>
             </div>
             <div className="input-group">
               <label>تخطيط القلب (Resting ECG)</label>
               <select id="restecg" value={formData.restecg} onChange={handleChange}>
-                <option value="0">Normal (طبيعي)</option>
-                <option value="1">ST-T Wave Abnormality</option>
-                <option value="2">Left Ventricular Hypertrophy</option>
+                <option value="0">طبيعي (Normal)</option>
+                <option value="1">اضطراب ST-T (ST-T Abnormality)</option>
+                <option value="2">تضخم البطين (Hypertrophy)</option>
               </select>
               <span className="hint">نتائج رسم القلب الكهربائي عند الراحة</span>
             </div>
@@ -148,9 +148,9 @@ function App() {
             <div className="input-group">
               <label>فحص الثلاسيميا (Thal)</label>
               <select id="thal" value={formData.thal} onChange={handleChange}>
-                <option value="1">Normal (طبيعي)</option>
-                <option value="2">Fixed Defect (عطل ثابت)</option>
-                <option value="3">Reversible Defect (عطل قابل للإصلاح)</option>
+                <option value="1">طبيعي (Normal)</option>
+                <option value="2">عطل ثابت (Fixed Defect)</option>
+                <option value="3">عطل قابل للإصلاح (Reversible Defect)</option>
               </select>
               <span className="hint">نتيجة فحص الدم الوراثي (Thalassemia)</span>
             </div>
@@ -183,7 +183,7 @@ function App() {
 
             <p className="advice">
               {result.prediction === 'Positive' 
-                ? "⚠️ تنبيه: تشير التحليلات إلى وجود علامات مرضية. يرجى مراجعة طبيب مختص فوراً لإجراء فحص سريري (Clinical Examination)." 
+                ? "⚠️ تنبيه: تشير التحليلات إلى وجود علامات مرضية. يرجى مراجعة طبيب مختص فوراً لإجراء فحص (Clinical Examination)." 
                 : "✅ تطمين: المؤشرات الحيوية ضمن النطاق الآمن. استمر في نمط حياتك الصحي (Healthy Lifestyle)."}
             </p>
             
