@@ -1,0 +1,11 @@
+Model,Accuracy
+Random Forest,0.9853658536585366
+Decision Tree,0.9853658536585366
+Neural Network (MLP),0.9853658536585366
+Gradient Boosting,0.9317073170731708
+Kernel SVM (RBF),0.8878048780487805
+K-Nearest Neighbors,0.8341463414634146
+AdaBoost,0.8146341463414634
+Support Vector Machine,0.8146341463414634
+Naive Bayes,0.8
+Logistic Regression,0.7951219512195122
